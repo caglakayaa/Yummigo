@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/Yummigo/assets/favicon-Djlrsfp7.svg" />
+    <title>yummigo.</title>
+    <script type="module" crossorigin src="/Yummigo/assets/index-CCb51FQ_.js"></script>
+    <link rel="stylesheet" crossorigin href="/Yummigo/assets/index-ZTq5liWG.css">
+  </head>
+  <body>
+    <main>
+      <header class="site-header">
+        <a class="brand" href="#" aria-label="Yummigo home">yummigo<span>.</span></a>
+        <nav id="main-nav" aria-label="Main navigation">
+          <a href="#categories">Categories</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#about">About</a>
+        </nav>
+        <button id="menu-button" class="menu-button" aria-label="Toggle menu">
+          <span></span><span></span>
+        </button>
+        <button id="nav-cta" class="nav-cta">Find me a meal</button>
+      </header>
+
+      <section class="hero" id="about">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span> Dinner indecision ends here</div>
+          <h1>Good food.<br /><em>Zero overthinking.</em></h1>
+          <p>
+            Pick a craving and we'll serve up a delicious idea. No endless scrolling, no decision
+            fatigue—just something worth cooking.
+          </p>
+          <form id="search-form" class="search-wrap">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m16 16 4 4" />
+            </svg>
+            <input
+              id="search-input"
+              placeholder="What are you craving?"
+              aria-label="Search categories"
+              autocomplete="off"
+            />
+            <button type="submit">Find it</button>
+            <div id="search-results" class="search-results" hidden></div>
+          </form>
+          <p class="search-hint">Try “Pasta”, “Chicken”, or search any craving</p>
+        </div>
+
+        <div class="hero-visual">
+          <div class="sun-shape"></div>
+          <img id="hero-img" alt="Fresh tagliatelle with tomatoes and basil" />
+          <div class="sticker">Tonight's<br />a pasta<br />night!</div>
+          <span class="scribble">Yum!</span>
+        </div>
+      </section>
+
+      <section class="categories-section" id="categories">
+        <div class="section-heading">
+          <div>
+            <p class="kicker">Pick your mood</p>
+            <h2>What sounds good?</h2>
+          </div>
+          <p>Choose a category and let us do the thinking.</p>
+        </div>
+        <div id="category-grid" class="category-grid"></div>
+      </section>
+
+      <section class="pick-section" id="pick">
+        <div id="pick-label" class="pick-label">Your pasta pick</div>
+        <div class="pick-card">
+          <div class="pick-image">
+            <img id="pick-img" alt="" />
+            <span id="pick-badge">Pasta</span>
+          </div>
+          <div class="pick-content">
+            <p id="pick-status" class="tiny-label">Yummigo suggests</p>
+            <h2 id="pick-title">Creamy tomato tagliatelle</h2>
+            <p id="pick-note" class="meal-note">
+              Silky, bright, and just the right amount of indulgent.
+            </p>
+            <div id="pick-meta" class="meal-meta"></div>
+            <div id="pick-ingredients" class="ingredients"></div>
+            <button id="surprise-button" class="surprise-button">
+              <span class="dice">◆</span> Give me another idea
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="how-section" id="how-it-works">
+        <p class="kicker">Simple on purpose</p>
+        <h2>From “I don't know” to dinner.</h2>
+        <div class="steps">
+          <div>
+            <span>01</span>
+            <h3>Choose a mood</h3>
+            <p>Pick the category that matches your craving.</p>
+          </div>
+          <div>
+            <span>02</span>
+            <h3>Get an idea</h3>
+            <p>We'll handpick something delicious for you.</p>
+          </div>
+          <div>
+            <span>03</span>
+            <h3>Cook happy</h3>
+            <p>Like it? Make it. Not quite? Shuffle again.</p>
+          </div>
+        </div>
+      </section>
+
+      <footer>
+        <a class="brand footer-brand" href="#">yummigo<span>.</span></a>
+        <p>Made for hungry people who can't decide.</p>
+        <p>© 2026 Yummigo</p>
+      </footer>
+    </main>
+
+  </body>
+</html>
